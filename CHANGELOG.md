@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Rebuild Port Mapper as a single C# / WPF executable for .NET Framework 4.8. The new file is `PortMapper.exe`.
+- Search both endpoints with Ctrl+F. Preview the forwarding direction in a dedicated editor.
+- Manage multiple IPv4 TCP mappings. New mappings default to local-only access on port 2222 with target port 22.
+- Edit a target in place. Check for conflicts and stale rules before writing, then verify the saved configuration.
+- Add background refresh, bilingual controls, administrator restart, endpoint paste and SSH command copying.
+- Correct forwarding direction in the guides. Local and release builds now use the same MSBuild project.
+
 ## Version 1.1.0 (2025-11-09)
 
 ### Added

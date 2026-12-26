@@ -1,0 +1,37 @@
+﻿<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>PortMapper</AssemblyName>
+    <RootNamespace>PortMapper</RootNamespace>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>dist\</OutputPath>
+    <BaseIntermediateOutputPath>build\wpf\</BaseIntermediateOutputPath>
+    <ApplicationIcon>port_map.ico</ApplicationIcon>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <CodePage>65001</CodePage>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="WindowsBase" />
+    <ApplicationDefinition Include="src\App.xaml" />
+    <Page Include="src\UI\*.xaml" />
+    <Compile Include="src\**\*.cs" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Test'">
+    <OutputType>Exe</OutputType>
+    <StartupObject>PortMapper.Tests</StartupObject>
+    <OutputPath>build\tests\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(Configuration)' == 'Test'">
+    <Compile Include="tests\*.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

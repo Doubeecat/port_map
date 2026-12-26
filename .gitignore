@@ -1,14 +1,18 @@
-# Python
+# Previous Python builds
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
 .Python
 
-# PyInstaller
+# Local build outputs
 build/
 dist/
 *.spec
+bin/
+obj/
+.vs/
+*.csproj.user
 
 # IDEs
 .vscode/
